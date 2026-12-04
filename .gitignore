@@ -1,0 +1,19 @@
+node_modules/
+dist/
+functions/lib/
+functions/node_modules/
+.firebase/
+firebase-debug.log
+firestore-debug.log
+.env
+.env.*
+!.env.example
+.DS_Store
+# Large ML datasets, trained weights & python cache
+quizforge-ml/data/*.parquet
+quizforge-ml/data/*.csv
+quizforge-ml/models/*.pt
+quizforge-ml/models/*.joblib
+quizforge-ml/catboost_info/
+**/__pycache__/
+*.pyc

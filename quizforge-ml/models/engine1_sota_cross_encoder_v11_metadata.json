@@ -1,0 +1,7 @@
+{
+  "architecture": "PretrainedHybridCrossEncoderV11",
+  "backbone": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "max_seq_len": 144,
+  "lexical_dim": 5,
+  "calibrated_threshold": 0.78
+}

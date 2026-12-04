@@ -1,0 +1,20 @@
+{
+  "architecture": "BloomDifficultySotaNetV18_Supreme",
+  "backbone": "xlm-roberta-base",
+  "max_seq_len": 96,
+  "cue_dim": 8,
+  "bloom_labels": [
+    "Remember",
+    "Understand",
+    "Apply",
+    "Analyze",
+    "Evaluate",
+    "Create"
+  ],
+  "difficulty_labels": [
+    "Easy",
+    "Medium",
+    "Hard"
+  ],
+  "full_6_bloom_coverage_across_splits": true
+}

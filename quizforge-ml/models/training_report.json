@@ -1,0 +1,30 @@
+{
+  "readiness": {
+    "samples": 2500000,
+    "cv_folds": 5,
+    "architecture": "5-Fold Stacking (XGB + LGBM + HGB + CATBOOST -> RidgeCV)",
+    "rmse": 1.2323,
+    "r2_score": 0.99716,
+    "train_sec": 1714.1
+  },
+  "bloom_classifier": {
+    "samples": 817513,
+    "cv_folds": 5,
+    "architecture": "5-Fold Stratified Stacking (Calibrated LinearSVC + SGD-Log + SGD-Huber -> LogisticMeta)",
+    "bloom_accuracy": 0.9086,
+    "bloom_f1": 0.908,
+    "difficulty_accuracy": 0.8837,
+    "difficulty_f1": 0.8823,
+    "train_sec": 9001.3
+  },
+  "anomaly_detector": {
+    "samples": 2000000,
+    "cv_folds": 5,
+    "architecture": "5-Fold Stratified Stacking (XGB + LGBM + HGB + CATBOOST -> LogisticMeta)",
+    "accuracy": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "train_sec": 788.2
+  },
+  "total_training_rows": 5317513
+}
